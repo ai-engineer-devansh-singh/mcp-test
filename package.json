@@ -1,0 +1,35 @@
+{
+  "name": "@mcp/hello-world",
+  "version": "0.1.0",
+  "description": "A simple MCP server that performs mathematical calculations",
+  "type": "module",
+  "bin": {
+    "hello-world": "./build/index.js"
+  },
+  "files": [
+    "build"
+  ],
+  "scripts": {
+    "build": "tsc && node -e \"require('fs').chmodSync('build/index.js', '755')\"",
+    "prepare": "npm run build",
+    "test": "node test/test.js",
+    "dev": "tsc --watch"
+  },
+  "keywords": [
+    "mcp",
+    "modelcontextprotocol",
+    "hello-world",
+    "math",
+    "calculator"
+  ],
+  "author": "ai-engineer-devansh-singh",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^0.5.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.5.4",
+    "typescript": "^5.6.2"
+  }
+}
+
