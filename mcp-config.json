@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "hello-world": {
+      "command": "npx",
+      "args": ["-y", "@mcp/hello-world"],
+      "env": {}
+    }
+  },
+  "deployment": {
+    "github": "ai-engineer-devansh-singh/mcp-test"
+  }
+}
+
